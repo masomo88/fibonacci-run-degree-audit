@@ -1,0 +1,52 @@
+{
+  "acquisition_date": "2026-11-26",
+  "purpose": "Identify exact source bytes inspected; not an endorsement or priority certificate.",
+  "sources": [
+    {
+      "url": "https://sites.cs.ucsb.edu/~omer/DOWNLOADABLE/Fibonacci-run_Graphs_II_21.pdf",
+      "sha256": "d050b0857268207a19dd25a0f45c130c60dfdec6944d4a9bce96ae1608317176",
+      "bytes": 962584,
+      "pdf_pages": 16,
+      "examined_locators": [
+        "Theorem 5.1: printed p. 61",
+        "Theorem 6.1: printed pp. 65-66",
+        "Example 6.3 and Conjecture 6.7: printed p. 66 / PDF p. 11"
+      ],
+      "redistributed": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2010.05521v1",
+      "sha256": "b6b20faf74ad80db91fa3b9085e81a5783c660eb549d82754233d8ffb4c315bf",
+      "bytes": 893381,
+      "pdf_pages": 23,
+      "examined_locators": [
+        "Theorem 6.1: PDF p. 15",
+        "Example 6.3 and Conjecture 6.7: PDF p. 16"
+      ],
+      "redistributed": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.19326v1",
+      "sha256": "4eaf63ab7ef26dfeab0315133bffc47698ab5d9a1142933148a593451bb9b814",
+      "bytes": 162109,
+      "pdf_pages": 12,
+      "examined_locators": [
+        "Abstract; Sections 1 and 3; reference list; text screened for the present question"
+      ],
+      "redistributed": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2401.14610v1",
+      "sha256": "de6c4c73478acb721953995ed048a4c21236957c362b3da96fb51ca687921012",
+      "bytes": 218560,
+      "pdf_pages": 20,
+      "examined_locators": [
+        "Abstract and introduction; statement scope; text screened for the present question"
+      ],
+      "redistributed": false
+    }
+  ],
+  "original_article_doi": "10.1016/j.dam.2021.05.018",
+  "original_article_arxiv": "2010.05521v1",
+  "copyright": "Full source documents are not distributed in this repository."
+}

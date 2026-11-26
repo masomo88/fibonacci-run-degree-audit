@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-26",
+  "environment": "new isolated virtual environment with pinned dependencies",
+  "versions": {
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "checks": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.949,
+      "stdout": "",
+      "stderr": "test_check_survives_optimized_python (test_audit.ExecutionTests.test_check_survives_optimized_python) ... ok\ntest_cli_rejects_invalid_scope (test_audit.ExecutionTests.test_cli_rejects_invalid_scope) ... ok\ntest_cli_rejects_tampered_evidence (test_audit.ExecutionTests.test_cli_rejects_tampered_evidence) ... ok\ntest_require_raises (test_audit.ExecutionTests.test_require_raises) ... ok\ntest_degree_two_certificate (test_audit.FormulaTests.test_degree_two_certificate) ... ok\ntest_finite_verifier_has_explicit_scope (test_audit.FormulaTests.test_finite_verifier_has_explicit_scope) ... ok\ntest_fixed_denominator_cannot_be_rescued_by_cancelling (test_audit.FormulaTests.test_fixed_denominator_cannot_be_rescued_by_cancelling) ... ok\ntest_missing_factorial_cannot_change_degree (test_audit.FormulaTests.test_missing_factorial_cannot_change_degree) ... ok\ntest_mutated_denominator_is_detected_by_literal_graph (test_audit.FormulaTests.test_mutated_denominator_is_detected_by_literal_graph) ... ok\ntest_n_zero_inclusion_does_not_change_positive_k (test_audit.FormulaTests.test_n_zero_inclusion_does_not_change_positive_k) ... ok\ntest_reduced_denominator_need_not_equal_normalization (test_audit.FormulaTests.test_reduced_denominator_need_not_equal_normalization) ... ok\ntest_removed_numerator_term_is_detected_by_literal_graph (test_audit.FormulaTests.test_removed_numerator_term_is_detected_by_literal_graph) ... ok\ntest_small_rational_coefficients_agree (test_audit.FormulaTests.test_small_rational_coefficients_agree) ... ok\ntest_two_source_transcriptions_and_factorization (test_audit.FormulaTests.test_two_source_transcriptions_and_factorization) ... ok\ntest_bad_dimensions_rejected (test_audit.GraphTests.test_bad_dimensions_rejected) ... ok\ntest_known_small_degree_vectors (test_audit.GraphTests.test_known_small_degree_vectors) ... ok\ntest_literal_and_monoid_generators (test_audit.GraphTests.test_literal_and_monoid_generators) ... ok\ntest_trailing_zeros_are_part_of_the_definition (test_audit.GraphTests.test_trailing_zeros_are_part_of_the_definition) ... ok\ntest_two_adjacency_algorithms (test_audit.GraphTests.test_two_adjacency_algorithms) ... ok\ntest_zero_dimension (test_audit.GraphTests.test_zero_dimension) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 3.531s\n\nOK\n"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "-O",
+        "scripts/verify.py",
+        "--check",
+        "data/verified-results.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.951,
+      "stdout": "PASS: source identities; graphs n=1..20; symbolic k=1..40\nExact degree-two certificate: 13, versus 19 in the literal statement.\nEvidence matches data/verified-results.json\n",
+      "stderr": ""
+    }
+  ],
+  "test_cases": 20,
+  "hosted_ci": {
+    "configured": true,
+    "executed": false,
+    "matrix": [
+      "3.11",
+      "3.13"
+    ],
+    "reason": "No remote repository was created during this preparation; only local runs are recorded."
+  },
+  "proof_assistant_verified": false,
+  "independent_human_specialist_review": false,
+  "novelty_and_priority": "not established",
+  "documentation_relative_links": "passed",
+  "verified_file_sha256": {
+    "PROOF.md": "751222e16b762453b0609197c4c91325761fa30495500966c030d2219e2cc151",
+    "requirements.txt": "6b1a7ac270f68f5ffadf2bca70cce50d4b82fa4902268b71ecb481db195aaaf1",
+    "fibonacci_audit/model.py": "2c9b787c16a8fc1c91edd9401ce6c8dad092fe76e1485f7e33b14a9958bec01f",
+    "fibonacci_audit/graphs.py": "85bc88474087a7399b4fea0c356e3ab2e431ff3e63dfd5bad7c26b5b0633b3fb",
+    "fibonacci_audit/verification.py": "c7a9916ea499c277c422b834e72210d4128746143ea204eb193d2c07c847c8c7",
+    "scripts/verify.py": "58bb9509ffc59af4f5f36d72bcf34b2e19806fca0fd38b2a1006cbf1b98ab59a",
+    "tests/test_audit.py": "aa29d2596b6a9c4a077b21def3241c9bc0511a904533ed216fdba99757d55f37"
+  }
+}

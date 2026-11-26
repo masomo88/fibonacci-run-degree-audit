@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-11-26",
+  "source": "https://api.crossref.org/works/10.1016/j.dam.2021.05.018",
+  "selected_metadata": {
+    "DOI": "10.1016/j.dam.2021.05.018",
+    "title": [
+      "Fibonacci-run graphs II: Degree sequences"
+    ],
+    "relation": {},
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          9
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          9
+        ]
+      ]
+    }
+  },
+  "observation": "The relation object was empty; update-to and updated-by were absent in the response.",
+  "limit": "Missing correction metadata is not proof that no erratum or equivalent result exists."
+}

@@ -1,0 +1,735 @@
+{
+  "degree_two_certificate": {
+    "actual_degree": 13,
+    "coefficients_ascending": [
+      0,
+      0,
+      1,
+      3,
+      2,
+      -4,
+      -8,
+      -3,
+      4,
+      5,
+      3,
+      0,
+      -2,
+      -1
+    ],
+    "printed_degree": 19
+  },
+  "graph_checks": [
+    {
+      "degree_counts": {
+        "1": 2
+      },
+      "n": 1,
+      "vertices": 2
+    },
+    {
+      "degree_counts": {
+        "1": 2,
+        "2": 1
+      },
+      "n": 2,
+      "vertices": 3
+    },
+    {
+      "degree_counts": {
+        "1": 1,
+        "2": 3,
+        "3": 1
+      },
+      "n": 3,
+      "vertices": 5
+    },
+    {
+      "degree_counts": {
+        "2": 5,
+        "3": 2,
+        "4": 1
+      },
+      "n": 4,
+      "vertices": 8
+    },
+    {
+      "degree_counts": {
+        "2": 5,
+        "3": 5,
+        "4": 2,
+        "5": 1
+      },
+      "n": 5,
+      "vertices": 13
+    },
+    {
+      "degree_counts": {
+        "2": 4,
+        "3": 8,
+        "4": 6,
+        "5": 2,
+        "6": 1
+      },
+      "n": 6,
+      "vertices": 21
+    },
+    {
+      "degree_counts": {
+        "2": 3,
+        "3": 12,
+        "4": 9,
+        "5": 7,
+        "6": 2,
+        "7": 1
+      },
+      "n": 7,
+      "vertices": 34
+    },
+    {
+      "degree_counts": {
+        "2": 2,
+        "3": 14,
+        "4": 16,
+        "5": 12,
+        "6": 8,
+        "7": 2,
+        "8": 1
+      },
+      "n": 8,
+      "vertices": 55
+    },
+    {
+      "degree_counts": {
+        "2": 2,
+        "3": 14,
+        "4": 24,
+        "5": 22,
+        "6": 15,
+        "7": 9,
+        "8": 2,
+        "9": 1
+      },
+      "n": 9,
+      "vertices": 89
+    },
+    {
+      "degree_counts": {
+        "10": 1,
+        "2": 2,
+        "3": 10,
+        "4": 39,
+        "5": 32,
+        "6": 30,
+        "7": 18,
+        "8": 10,
+        "9": 2
+      },
+      "n": 10,
+      "vertices": 144
+    },
+    {
+      "degree_counts": {
+        "10": 2,
+        "11": 1,
+        "2": 2,
+        "3": 10,
+        "4": 42,
+        "5": 57,
+        "6": 48,
+        "7": 39,
+        "8": 21,
+        "9": 11
+      },
+      "n": 11,
+      "vertices": 233
+    },
+    {
+      "degree_counts": {
+        "10": 12,
+        "11": 2,
+        "12": 1,
+        "2": 2,
+        "3": 8,
+        "4": 46,
+        "5": 84,
+        "6": 81,
+        "7": 68,
+        "8": 49,
+        "9": 24
+      },
+      "n": 12,
+      "vertices": 377
+    },
+    {
+      "degree_counts": {
+        "10": 27,
+        "11": 13,
+        "12": 2,
+        "13": 1,
+        "2": 2,
+        "3": 10,
+        "4": 39,
+        "5": 118,
+        "6": 128,
+        "7": 118,
+        "8": 92,
+        "9": 60
+      },
+      "n": 13,
+      "vertices": 610
+    },
+    {
+      "degree_counts": {
+        "10": 72,
+        "11": 30,
+        "12": 14,
+        "13": 2,
+        "14": 1,
+        "2": 2,
+        "3": 8,
+        "4": 43,
+        "5": 134,
+        "6": 201,
+        "7": 194,
+        "8": 166,
+        "9": 120
+      },
+      "n": 14,
+      "vertices": 987
+    },
+    {
+      "degree_counts": {
+        "10": 152,
+        "11": 85,
+        "12": 33,
+        "13": 15,
+        "14": 2,
+        "15": 1,
+        "2": 2,
+        "3": 10,
+        "4": 39,
+        "5": 148,
+        "6": 285,
+        "7": 313,
+        "8": 286,
+        "9": 226
+      },
+      "n": 15,
+      "vertices": 1597
+    },
+    {
+      "degree_counts": {
+        "10": 299,
+        "11": 188,
+        "12": 99,
+        "13": 36,
+        "14": 16,
+        "15": 2,
+        "16": 1,
+        "2": 2,
+        "3": 8,
+        "4": 45,
+        "5": 152,
+        "6": 370,
+        "7": 480,
+        "8": 478,
+        "9": 408
+      },
+      "n": 16,
+      "vertices": 2584
+    },
+    {
+      "degree_counts": {
+        "10": 565,
+        "11": 386,
+        "12": 228,
+        "13": 114,
+        "14": 39,
+        "15": 17,
+        "16": 2,
+        "17": 1,
+        "2": 2,
+        "3": 10,
+        "4": 43,
+        "5": 155,
+        "6": 458,
+        "7": 687,
+        "8": 770,
+        "9": 704
+      },
+      "n": 17,
+      "vertices": 4181
+    },
+    {
+      "degree_counts": {
+        "10": 1006,
+        "11": 762,
+        "12": 488,
+        "13": 272,
+        "14": 130,
+        "15": 42,
+        "16": 18,
+        "17": 2,
+        "18": 1,
+        "2": 2,
+        "3": 8,
+        "4": 48,
+        "5": 168,
+        "6": 500,
+        "7": 972,
+        "8": 1162,
+        "9": 1184
+      },
+      "n": 18,
+      "vertices": 6765
+    },
+    {
+      "degree_counts": {
+        "10": 1755,
+        "11": 1400,
+        "12": 1004,
+        "13": 606,
+        "14": 320,
+        "15": 147,
+        "16": 45,
+        "17": 19,
+        "18": 2,
+        "19": 1,
+        "2": 2,
+        "3": 10,
+        "4": 47,
+        "5": 170,
+        "6": 570,
+        "7": 1235,
+        "8": 1733,
+        "9": 1880
+      },
+      "n": 19,
+      "vertices": 10946
+    },
+    {
+      "degree_counts": {
+        "10": 2907,
+        "11": 2526,
+        "12": 1903,
+        "13": 1296,
+        "14": 741,
+        "15": 372,
+        "16": 165,
+        "17": 48,
+        "18": 20,
+        "19": 2,
+        "2": 2,
+        "20": 1,
+        "3": 8,
+        "4": 51,
+        "5": 192,
+        "6": 584,
+        "7": 1552,
+        "8": 2421,
+        "9": 2920
+      },
+      "n": 20,
+      "vertices": 17711
+    }
+  ],
+  "interpretation": "fixed printed denominator; exact numerator degree",
+  "limits": [
+    "Finite computations do not prove the all-k result.",
+    "PROOF.md derives the all-k result from published Theorem 6.1.",
+    "Typographical intent and priority are not established.",
+    "No proof-assistant or independent specialist review is claimed."
+  ],
+  "schema_version": 1,
+  "scope": {
+    "direct_derivative_k": [
+      1,
+      4
+    ],
+    "direct_rational_k": [
+      1,
+      8
+    ],
+    "graphs_n": [
+      1,
+      20
+    ],
+    "literal_cube_scan_n": [
+      1,
+      12
+    ],
+    "pairwise_adjacency_n": [
+      1,
+      10
+    ],
+    "symbolic_k": [
+      1,
+      40
+    ]
+  },
+  "source_doi": "10.1016/j.dam.2021.05.018",
+  "source_identity_checks": "passed",
+  "symbolic_checks": [
+    {
+      "actual_degree_with_printed_denominator": 7,
+      "degree_with_doubled_exponent": 11,
+      "k": 1,
+      "leading_at_infinity": 1,
+      "printed_degree": 11,
+      "small_denominator_exponent": 0,
+      "small_numerator_degree": 3
+    },
+    {
+      "actual_degree_with_printed_denominator": 13,
+      "degree_with_doubled_exponent": 19,
+      "k": 2,
+      "leading_at_infinity": 1,
+      "printed_degree": 19,
+      "small_denominator_exponent": 1,
+      "small_numerator_degree": 9
+    },
+    {
+      "actual_degree_with_printed_denominator": 18,
+      "degree_with_doubled_exponent": 26,
+      "k": 3,
+      "leading_at_infinity": 2,
+      "printed_degree": 26,
+      "small_denominator_exponent": 1,
+      "small_numerator_degree": 12
+    },
+    {
+      "actual_degree_with_printed_denominator": 24,
+      "degree_with_doubled_exponent": 34,
+      "k": 4,
+      "leading_at_infinity": 1,
+      "printed_degree": 34,
+      "small_denominator_exponent": 2,
+      "small_numerator_degree": 18
+    },
+    {
+      "actual_degree_with_printed_denominator": 29,
+      "degree_with_doubled_exponent": 41,
+      "k": 5,
+      "leading_at_infinity": 3,
+      "printed_degree": 41,
+      "small_denominator_exponent": 2,
+      "small_numerator_degree": 21
+    },
+    {
+      "actual_degree_with_printed_denominator": 35,
+      "degree_with_doubled_exponent": 49,
+      "k": 6,
+      "leading_at_infinity": 1,
+      "printed_degree": 49,
+      "small_denominator_exponent": 3,
+      "small_numerator_degree": 27
+    },
+    {
+      "actual_degree_with_printed_denominator": 40,
+      "degree_with_doubled_exponent": 56,
+      "k": 7,
+      "leading_at_infinity": 4,
+      "printed_degree": 56,
+      "small_denominator_exponent": 3,
+      "small_numerator_degree": 30
+    },
+    {
+      "actual_degree_with_printed_denominator": 46,
+      "degree_with_doubled_exponent": 64,
+      "k": 8,
+      "leading_at_infinity": 1,
+      "printed_degree": 64,
+      "small_denominator_exponent": 4,
+      "small_numerator_degree": 36
+    },
+    {
+      "actual_degree_with_printed_denominator": 51,
+      "degree_with_doubled_exponent": 71,
+      "k": 9,
+      "leading_at_infinity": 5,
+      "printed_degree": 71,
+      "small_denominator_exponent": 4,
+      "small_numerator_degree": 39
+    },
+    {
+      "actual_degree_with_printed_denominator": 57,
+      "degree_with_doubled_exponent": 79,
+      "k": 10,
+      "leading_at_infinity": 1,
+      "printed_degree": 79,
+      "small_denominator_exponent": 5,
+      "small_numerator_degree": 45
+    },
+    {
+      "actual_degree_with_printed_denominator": 62,
+      "degree_with_doubled_exponent": 86,
+      "k": 11,
+      "leading_at_infinity": 6,
+      "printed_degree": 86,
+      "small_denominator_exponent": 5,
+      "small_numerator_degree": 48
+    },
+    {
+      "actual_degree_with_printed_denominator": 68,
+      "degree_with_doubled_exponent": 94,
+      "k": 12,
+      "leading_at_infinity": 1,
+      "printed_degree": 94,
+      "small_denominator_exponent": 6,
+      "small_numerator_degree": 54
+    },
+    {
+      "actual_degree_with_printed_denominator": 73,
+      "degree_with_doubled_exponent": 101,
+      "k": 13,
+      "leading_at_infinity": 7,
+      "printed_degree": 101,
+      "small_denominator_exponent": 6,
+      "small_numerator_degree": 57
+    },
+    {
+      "actual_degree_with_printed_denominator": 79,
+      "degree_with_doubled_exponent": 109,
+      "k": 14,
+      "leading_at_infinity": 1,
+      "printed_degree": 109,
+      "small_denominator_exponent": 7,
+      "small_numerator_degree": 63
+    },
+    {
+      "actual_degree_with_printed_denominator": 84,
+      "degree_with_doubled_exponent": 116,
+      "k": 15,
+      "leading_at_infinity": 8,
+      "printed_degree": 116,
+      "small_denominator_exponent": 7,
+      "small_numerator_degree": 66
+    },
+    {
+      "actual_degree_with_printed_denominator": 90,
+      "degree_with_doubled_exponent": 124,
+      "k": 16,
+      "leading_at_infinity": 1,
+      "printed_degree": 124,
+      "small_denominator_exponent": 8,
+      "small_numerator_degree": 72
+    },
+    {
+      "actual_degree_with_printed_denominator": 95,
+      "degree_with_doubled_exponent": 131,
+      "k": 17,
+      "leading_at_infinity": 9,
+      "printed_degree": 131,
+      "small_denominator_exponent": 8,
+      "small_numerator_degree": 75
+    },
+    {
+      "actual_degree_with_printed_denominator": 101,
+      "degree_with_doubled_exponent": 139,
+      "k": 18,
+      "leading_at_infinity": 1,
+      "printed_degree": 139,
+      "small_denominator_exponent": 9,
+      "small_numerator_degree": 81
+    },
+    {
+      "actual_degree_with_printed_denominator": 106,
+      "degree_with_doubled_exponent": 146,
+      "k": 19,
+      "leading_at_infinity": 10,
+      "printed_degree": 146,
+      "small_denominator_exponent": 9,
+      "small_numerator_degree": 84
+    },
+    {
+      "actual_degree_with_printed_denominator": 112,
+      "degree_with_doubled_exponent": 154,
+      "k": 20,
+      "leading_at_infinity": 1,
+      "printed_degree": 154,
+      "small_denominator_exponent": 10,
+      "small_numerator_degree": 90
+    },
+    {
+      "actual_degree_with_printed_denominator": 117,
+      "degree_with_doubled_exponent": 161,
+      "k": 21,
+      "leading_at_infinity": 11,
+      "printed_degree": 161,
+      "small_denominator_exponent": 10,
+      "small_numerator_degree": 93
+    },
+    {
+      "actual_degree_with_printed_denominator": 123,
+      "degree_with_doubled_exponent": 169,
+      "k": 22,
+      "leading_at_infinity": 1,
+      "printed_degree": 169,
+      "small_denominator_exponent": 11,
+      "small_numerator_degree": 99
+    },
+    {
+      "actual_degree_with_printed_denominator": 128,
+      "degree_with_doubled_exponent": 176,
+      "k": 23,
+      "leading_at_infinity": 12,
+      "printed_degree": 176,
+      "small_denominator_exponent": 11,
+      "small_numerator_degree": 102
+    },
+    {
+      "actual_degree_with_printed_denominator": 134,
+      "degree_with_doubled_exponent": 184,
+      "k": 24,
+      "leading_at_infinity": 1,
+      "printed_degree": 184,
+      "small_denominator_exponent": 12,
+      "small_numerator_degree": 108
+    },
+    {
+      "actual_degree_with_printed_denominator": 139,
+      "degree_with_doubled_exponent": 191,
+      "k": 25,
+      "leading_at_infinity": 13,
+      "printed_degree": 191,
+      "small_denominator_exponent": 12,
+      "small_numerator_degree": 111
+    },
+    {
+      "actual_degree_with_printed_denominator": 145,
+      "degree_with_doubled_exponent": 199,
+      "k": 26,
+      "leading_at_infinity": 1,
+      "printed_degree": 199,
+      "small_denominator_exponent": 13,
+      "small_numerator_degree": 117
+    },
+    {
+      "actual_degree_with_printed_denominator": 150,
+      "degree_with_doubled_exponent": 206,
+      "k": 27,
+      "leading_at_infinity": 14,
+      "printed_degree": 206,
+      "small_denominator_exponent": 13,
+      "small_numerator_degree": 120
+    },
+    {
+      "actual_degree_with_printed_denominator": 156,
+      "degree_with_doubled_exponent": 214,
+      "k": 28,
+      "leading_at_infinity": 1,
+      "printed_degree": 214,
+      "small_denominator_exponent": 14,
+      "small_numerator_degree": 126
+    },
+    {
+      "actual_degree_with_printed_denominator": 161,
+      "degree_with_doubled_exponent": 221,
+      "k": 29,
+      "leading_at_infinity": 15,
+      "printed_degree": 221,
+      "small_denominator_exponent": 14,
+      "small_numerator_degree": 129
+    },
+    {
+      "actual_degree_with_printed_denominator": 167,
+      "degree_with_doubled_exponent": 229,
+      "k": 30,
+      "leading_at_infinity": 1,
+      "printed_degree": 229,
+      "small_denominator_exponent": 15,
+      "small_numerator_degree": 135
+    },
+    {
+      "actual_degree_with_printed_denominator": 172,
+      "degree_with_doubled_exponent": 236,
+      "k": 31,
+      "leading_at_infinity": 16,
+      "printed_degree": 236,
+      "small_denominator_exponent": 15,
+      "small_numerator_degree": 138
+    },
+    {
+      "actual_degree_with_printed_denominator": 178,
+      "degree_with_doubled_exponent": 244,
+      "k": 32,
+      "leading_at_infinity": 1,
+      "printed_degree": 244,
+      "small_denominator_exponent": 16,
+      "small_numerator_degree": 144
+    },
+    {
+      "actual_degree_with_printed_denominator": 183,
+      "degree_with_doubled_exponent": 251,
+      "k": 33,
+      "leading_at_infinity": 17,
+      "printed_degree": 251,
+      "small_denominator_exponent": 16,
+      "small_numerator_degree": 147
+    },
+    {
+      "actual_degree_with_printed_denominator": 189,
+      "degree_with_doubled_exponent": 259,
+      "k": 34,
+      "leading_at_infinity": 1,
+      "printed_degree": 259,
+      "small_denominator_exponent": 17,
+      "small_numerator_degree": 153
+    },
+    {
+      "actual_degree_with_printed_denominator": 194,
+      "degree_with_doubled_exponent": 266,
+      "k": 35,
+      "leading_at_infinity": 18,
+      "printed_degree": 266,
+      "small_denominator_exponent": 17,
+      "small_numerator_degree": 156
+    },
+    {
+      "actual_degree_with_printed_denominator": 200,
+      "degree_with_doubled_exponent": 274,
+      "k": 36,
+      "leading_at_infinity": 1,
+      "printed_degree": 274,
+      "small_denominator_exponent": 18,
+      "small_numerator_degree": 162
+    },
+    {
+      "actual_degree_with_printed_denominator": 205,
+      "degree_with_doubled_exponent": 281,
+      "k": 37,
+      "leading_at_infinity": 19,
+      "printed_degree": 281,
+      "small_denominator_exponent": 18,
+      "small_numerator_degree": 165
+    },
+    {
+      "actual_degree_with_printed_denominator": 211,
+      "degree_with_doubled_exponent": 289,
+      "k": 38,
+      "leading_at_infinity": 1,
+      "printed_degree": 289,
+      "small_denominator_exponent": 19,
+      "small_numerator_degree": 171
+    },
+    {
+      "actual_degree_with_printed_denominator": 216,
+      "degree_with_doubled_exponent": 296,
+      "k": 39,
+      "leading_at_infinity": 20,
+      "printed_degree": 296,
+      "small_denominator_exponent": 19,
+      "small_numerator_degree": 174
+    },
+    {
+      "actual_degree_with_printed_denominator": 222,
+      "degree_with_doubled_exponent": 304,
+      "k": 40,
+      "leading_at_infinity": 1,
+      "printed_degree": 304,
+      "small_denominator_exponent": 20,
+      "small_numerator_degree": 180
+    }
+  ]
+}
