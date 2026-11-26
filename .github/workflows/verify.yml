@@ -1,0 +1,30 @@
+name: Exact audit
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.13']
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install recorded dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Regression and adversarial checks
+        run: python -m unittest discover -s tests -v
+      - name: Reproduce committed finite evidence with checks enabled under optimization
+        run: python -O scripts/verify.py --check data/verified-results.json
