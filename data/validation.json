@@ -39,12 +39,31 @@
   "test_cases": 20,
   "hosted_ci": {
     "configured": true,
-    "executed": false,
+    "executed": true,
     "matrix": [
       "3.11",
       "3.13"
     ],
-    "reason": "No remote repository was created during this preparation; only local runs are recorded."
+    "conclusion": "success",
+    "run_url": "https://github.com/masomo88/fibonacci-run-degree-audit/actions/runs/45832615801",
+    "tested_commit": "faea79953e1d4ab2905dc6462cc52cd8ca523e7b",
+    "completed_at": "2026-11-26T13:48:15Z",
+    "jobs": [
+      {
+        "python": "3.11",
+        "job_id": 139953030361,
+        "conclusion": "success",
+        "test_cases": 20,
+        "evidence_matches": true
+      },
+      {
+        "python": "3.13",
+        "job_id": 139953030907,
+        "conclusion": "success",
+        "test_cases": 20,
+        "evidence_matches": true
+      }
+    ]
   },
   "proof_assistant_verified": false,
   "independent_human_specialist_review": false,

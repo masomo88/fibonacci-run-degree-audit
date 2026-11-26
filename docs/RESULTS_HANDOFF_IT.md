@@ -21,8 +21,10 @@ a revisione specialistica indipendente e non formalizzata in un proof assistant.
 - **Novità:** non accertata. Non è dimostrato che nessuno o nessun'altra IA
   abbia già eseguito questa analisi. La ricerca di precedenti è documentata
   con limiti espliciti.
-- **Pubblicazione:** repository locale e archivio pronti; nessuna pubblicazione
-  remota o esecuzione GitHub Actions viene dichiarata senza riscontro.
+- **Pubblicazione:** [repository pubblica](https://github.com/masomo88/fibonacci-run-degree-audit);
+  [GitHub Actions](https://github.com/masomo88/fibonacci-run-degree-audit/actions/runs/45832615801)
+  completato con successo su Python 3.11 e 3.13 (20 test per versione,
+  riproduzione esatta dei dati).
 
 Materiale verificabile nel pacchetto:
 [README](../README.md), [prova](../PROOF.md),
